@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechSolutions — Soluções em TI</title>
+  <meta name="description" content="TechSolutions: consultoria em TI, segurança da informação, cloud computing, automação e suporte técnico 24/7. Fundada por Enzo dos Santos Adriano.">
+  <meta name="keywords" content="Consultoria em TI, Cloud Computing, Segurança Digital, Automação Empresarial, Suporte Técnico 24/7">
+  <meta name="author" content="TechSolutions">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="TechSolutions — Soluções em TI">
+  <meta property="og:description" content="Consultoria em TI, segurança da informação, cloud computing e suporte técnico.">
+  <meta property="og:type" content="website">
+
+  <style>
+    /* Basic Reset */
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:#0b0b0b;color:#e6e6e6;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+
+    /* Layout */
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    header{position:sticky;top:0;z-index:50;background:linear-gradient(180deg, rgba(0,0,0,0.9), rgba(0,0,0,0.8));border-bottom:1px solid rgba(255,255,255,0.03)}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo-mark{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,#1a1a1a,#050505);display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,0.04)}
+    .logo-mark strong{font-size:18px;color:#fff}
+    nav ul{display:flex;gap:16px;align-items:center;list-style:none}
+    nav li a{padding:8px 10px;border-radius:6px;font-weight:600;color:#cfcfcf}
+    nav li a:hover{background:rgba(255,255,255,0.03)}
+    .cta{background:linear-gradient(90deg,#00ffd0,#00bfff);color:#000;padding:8px 12px;border-radius:8px;font-weight:700}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:36px;align-items:center;padding:56px 0}
+    .hero h1{font-size:36px;line-height:1.05;margin-bottom:14px;color:#fff}
+    .hero p{color:#bfbfbf;margin-bottom:18px}
+    .hero .actions{display:flex;gap:12px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+
+    /* Grids */
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .grid-resp{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .service{padding:18px;border-radius:10px;background:rgba(255,255,255,0.01);border:1px solid rgba(255,255,255,0.03)}
+    .service h3{margin-bottom:8px;color:#00ffd0}
+    .muted{color:#cfcfcf}
+
+    section{padding:44px 0;border-top:1px solid rgba(255,255,255,0.02)}
+    h2.section-title{font-size:24px;margin-bottom:12px}
+
+    /* CEO */
+    .ceo{display:flex;gap:20px;align-items:center}
+    .ceo .photo{width:160px;height:160px;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,0.04);background:#111;display:flex;align-items:center;justify-content:center}
+    .placeholder{font-size:12px;color:#7a7a7a}
+
+    /* Portfolio */
+    .project{padding:14px;border-radius:10px;background:rgba(255,255,255,0.01);border:1px solid rgba(255,255,255,0.03)}
+    .metrics{color:#b7f0e6;font-weight:700}
+
+    /* Blog */
+    .post{padding:14px;border-radius:10px;background:rgba(255,255,255,0.01);border:1px solid rgba(255,255,255,0.03)}
+    .post time{display:block;color:#9b9b9b;margin-bottom:8px}
+
+    /* Contact */
+    .contact-grid{display:grid;grid-template-columns:1fr 360px;gap:20px}
+    input,textarea,select{width:100%;padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:#0b0b0b;color:#e6e6e6}
+    textarea{min-height:120px}
+    .btn-primary{background:linear-gradient(90deg,#00ffd0,#00bfff);color:#000;padding:12px 16px;border-radius:10px;border:none;font-weight:700}
+
+    footer{padding:28px 0;color:#9b9b9b}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:repeat(2,1fr)}
+      .contact-grid{grid-template-columns:1fr}
+    }
+    @media (max-width:600px){
+      nav ul{display:none}
+      .hero h1{font-size:26px}
+      .grid-3{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <div class="logo-mark"><strong>TS</strong></div>
+        <div>
+          <div style="font-weight:800">TechSolutions</div>
+          <div style="font-size:12px;color:#9b9b9b;margin-top:2px">Soluções em TI • Preto & Cinza</div>
+        </div>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#home">Início</a></li>
+          <li><a href="#about">Sobre</a></li>
+          <li><a href="#services">Serviços</a></li>
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#ceo">CEO</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="actions">
+        <a class="cta" href="#contact">Solicitar Orçamento</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="home">
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Seção principal">
+      <div>
+        <h1>Tecnologia inteligente para empresas modernas</h1>
+        <p class="muted">A TechSolutions conecta inovação, segurança e performance para transformar negócios. Soluções em TI sob medida, suporte 24/7 e infraestrutura escalável.</p>
+        <div class="actions" style="margin-top:16px">
+          <a class="cta" href="#contact">Solicitar Orçamento</a>
+          <a class="card" href="#services" style="display:inline-flex;align-items:center;justify-content:center">Ver Serviços</a>
+        </div>
+
+        <div style="margin-top:26px" class="grid-resp">
+          <div class="service"><h3>Inovação Contínua</h3><p class="muted">Adoção de tecnologias atuais e práticas ágeis para entrega rápida.</p></div>
+          <div class="service"><h3>Suporte 24/7</h3><p class="muted">Atendimento com SLAs configuráveis e resposta imediata a incidentes.</p></div>
+          <div class="service"><h3>Soluções Personalizadas</h3><p class="muted">Projetos desenhados para as necessidades específicas do seu negócio.</p></div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h4>Contato Rápido</h4>
+          <p class="muted">WhatsApp: <strong>+55 16 97603-9632</strong></p>
+          <p class="muted">Telefone fixo: <strong>+55 16 97603-9632</strong></p>
+          <p class="muted">E-mail: <strong>contato@techsolutions.com.br</strong></p>
+          <p class="muted">Atendimento: <strong>Seg–Sex • 11:00–18:00</strong></p>
+          <div style="margin-top:12px;display:flex;flex-direction:column;gap:8px">
+            <a class="btn-primary" href="https://wa.me/5516976039632" target="_blank">Abrir WhatsApp</a>
+            <a class="card" href="mailto:contato@techsolutions.com.br">Enviar E-mail</a>
+          </div>
+        </div>
+
+        <div style="margin-top:16px" class="card">
+          <h4>Planos Rápidos</h4>
+          <p class="muted">Básico • Profissional • Enterprise — planos flexíveis conforme necessidade. (Detalhes na seção Serviços)</p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" aria-labelledby="aboutTitle">
+      <h2 class="section-title" id="aboutTitle">Quem Somos</h2>
+      <p class="muted">A TechSolutions nasceu para oferecer soluções inovadoras e confiáveis em tecnologia da informação. Nossa missão é transformar tecnologia em vantagem competitiva, entregando performance, segurança e sustentabilidade operacional.</p>
+
+      <div style="margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px">
+        <div class="card"><h3>Missão</h3><p class="muted">Fornecer soluções de TI confiáveis e inteligentes que potencializem negócios.</p></div>
+        <div class="card"><h3>Visão</h3><p class="muted">Ser referência em inovação tecnológica e suporte em TI no Brasil.</p></div>
+        <div class="card"><h3>Valores</h3><p class="muted">Inovação, ética, transparência, agilidade e compromisso com resultados.</p></div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" aria-labelledby="servicesTitle">
+      <h2 class="section-title" id="servicesTitle">Serviços & Planos</h2>
+      <p class="muted">Oferecemos pacotes modulares: escolha um plano base e ajuste com add-ons. Abaixo a descrição técnica e os planos.</p>
+
+      <div style="margin-top:18px" class="grid-3">
+        <div class="service">
+          <h3>Consultoria em TI</h3>
+          <p class="muted">Análise de ambiente, roadmap estratégico, governança de TI e planejamento de capacidade.</p>
+          <ul class="muted">
+            <li>Arquitetura de sistemas</li>
+            <li>Auditoria e conformidade</li>
+            <li>Gestão de projetos (PMO)</li>
+          </ul>
+        </div>
+
+        <div class="service">
+          <h3>Segurança da Informação</h3>
+          <p class="muted">Implementação de firewall, EDR, antivírus corporativo, políticas de acesso e SOC (monitoramento 24/7).</p>
+          <ul class="muted">
+            <li>Testes de penetração (pentest)</li>
+            <li>Hardening de servidores</li>
+            <li>Plano de resposta a incidentes</li>
+          </ul>
+        </div>
+
+        <div class="service">
+          <h3>Cloud & Virtualização</h3>
+          <p class="muted">Migração para nuvem (AWS / Azure / Google Cloud), containers, backup e disaster recovery.</p>
+          <ul class="muted">
+            <li>Infraestrutura como código (IaC)</li>
+            <li>Configuração de VPCs e redes seguras</li>
+            <li>Redução de custos e right-sizing</li>
+          </ul>
+        </div>
+
+        <div class="service">
+          <h3>Automação & RPA</h3>
+          <p class="muted">Automação de tarefas repetitivas via scripts, integração de APIs e RPA (Robotic Process Automation).</p>
+          <ul class="muted">
+            <li>Automação de rotinas administrativas</li>
+            <li>Integração entre sistemas legados</li>
+            <li>Monitoramento automatizado</li>
+          </ul>
+        </div>
+
+        <div class="service">
+          <h3>Suporte Técnico Avançado</h3>
+          <p class="muted">Atendimento 24/7, NOC, SLA personalizável e suporte remoto/onsite.</p>
+          <ul class="muted">
+            <li>Monitoramento proativo</li>
+            <li>Gestão de patches e updates</li>
+            <li>Equipe remota especializada</li>
+          </ul>
+        </div>
+
+        <div class="service">
+          <h3>Projetos Sob Medida</h3>
+          <p class="muted">Desenvolvimento de soluções customizadas, integrações e entrega full-stack.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:18px" class="card">
+        <h3>Planos</h3>
+        <p class="muted"><strong>Básico</strong>: Monitoramento essencial, suporte horário comercial e backup semanal. <br><strong>Profissional</strong>: Inclui monitoramento 24/7, SLA padrão, migração para nuvem e hardening. <br><strong>Enterprise</strong>: Suporte dedicado, SOC completo, arquitetura resiliente e consultoria estratégica contínua.</p>
+      </div>
+
+      <div style="margin-top:12px" class="muted">Tecnologias: <strong>AWS</strong>, <strong>Azure</strong>, <strong>Google Cloud</strong>, <strong>Firewall (Fortinet/Palo Alto)</strong>, <strong>EDR</strong>, <strong>Docker/Kubernetes</strong>, <strong>IaC (Terraform)</strong></div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" aria-labelledby="portfolioTitle">
+      <h2 class="section-title" id="portfolioTitle">Portfólio & Cases</h2>
+      <p class="muted">Projetos selecionados com resultados quantificáveis.</p>
+
+      <div style="margin-top:18px" class="grid-resp">
+        <div class="project">
+          <h4>Empresa Alfa — Migração para Nuvem</h4>
+          <p class="muted">Migramos infraestrutura física para AWS com automação de deploy e backup. Resultado: <span class="metrics">redução de custos em 35%</span> e aumento de disponibilidade para 99.95%.</p>
+        </div>
+
+        <div class="project">
+          <h4>Grupo Orion — Segurança Corporativa</h4>
+          <p class="muted">Implementação de SOC e EDR, além de políticas de acesso zero-trust. Resultado: <span class="metrics">bloqueio de 98%</span> de tentativas maliciosas e melhoria no tempo de resposta.</p>
+        </div>
+
+        <div class="project">
+          <h4>Startup Vega — Infraestrutura Escalável</h4>
+          <p class="muted">Arquitetura em containers e Kubernetes, CI/CD, e autoscaling. Resultado: <span class="metrics">50% redução</span> no tempo de deploy e aumento na resiliência.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CEO -->
+    <section id="ceo" aria-labelledby="ceoTitle">
+      <h2 class="section-title" id="ceoTitle">CEO — Enzo dos Santos Adriano</h2>
+      <div class="ceo" style="margin-top:18px">
+        <div class="photo">
+          <div style="text-align:center;padding:12px"><div class="placeholder">Foto P&amp;B (substituir)</div></div>
+        </div>
+        <div style="flex:1">
+          <h3 style="margin-bottom:6px">Enzo dos Santos Adriano — 17 anos</h3>
+          <p class="muted">Enzo é fundador e CEO da TechSolutions. Começou no mundo da tecnologia ainda jovem, estudando redes, programação e infraestrutura por conta própria. Aos 15 anos, já apoiava pequenos negócios locais com automações e manutenção de redes.</p>
+          <p class="muted">Principais projetos: migração de servidores para nuvem, implementação de SOC para médias empresas e automações internas que reduziram retrabalho em processos administrativos.</p>
+          <p class="muted">Visão: tornar tecnologia acessível a empresas de todos os tamanhos, com foco em segurança, escalabilidade e eficiência operacional.</p>
+          <p style="margin-top:8px;color:#bfbfbf"><em>Mensagem do CEO:</em> "Acredito que a tecnologia deve ser um multiplicador de eficiência — quando bem aplicada, transforma negócios e vidas."</p>
+          <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+            <a class="card" href="https://instagram.com/santoos99k" target="_blank">Instagram</a>
+            <a class="card" href="#">LinkedIn (em breve)</a>
+            <a class="card" href="#contact">Fale com Enzo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" aria-labelledby="testTitle">
+      <h2 class="section-title" id="testTitle">Depoimentos</h2>
+      <div style="margin-top:18px" class="grid-resp">
+        <div class="card"><p class="muted">"A TechSolutions melhorou nossa segurança e reduziu o downtime." — João Mendes, CEO</p></div>
+        <div class="card"><p class="muted">"Profissionalismo e entrega no prazo. Recomendo." — Carla Silva, Diretora de Operações</p></div>
+        <div class="card"><p class="muted">"Equipe técnica muito competente e ágil." — Lucas Almeida, CTO</p></div>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section id="blog" aria-labelledby="blogTitle">
+      <h2 class="section-title" id="blogTitle">Blog & Conteúdo</h2>
+      <p class="muted">Artigos e guias técnicos escritos pela equipe da TechSolutions.</p>
+
+      <div style="margin-top:18px" class="grid-resp">
+        <article class="post">
+          <time datetime="2025-07-01">01 Jul 2025</time>
+          <h4>5 dicas para proteger sua empresa contra ataques cibernéticos</h4>
+          <p class="muted">Por Enzo dos Santos Adriano — Dicas práticas de segurança para reduzir riscos e proteger dados sensíveis.</p>
+        </article>
+
+        <article class="post">
+          <time datetime="2025-06-10">10 Jun 2025</time>
+          <h4>Cloud Computing: como reduzir custos com escalabilidade</h4>
+          <p class="muted">Por Enzo dos Santos Adriano — Estratégias para migrar e otimizar recursos na nuvem sem comprometer desempenho.</p>
+        </article>
+
+        <article class="post">
+          <time datetime="2025-05-18">18 May 2025</time>
+          <h4>Automação em TI: exemplos práticos para sua empresa</h4>
+          <p class="muted">Por TechSolutions — Casos de uso de automação que geram redução de tempo e custos operacionais.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" aria-labelledby="contactTitle">
+      <h2 class="section-title" id="contactTitle">Fale com a TechSolutions</h2>
+      <div class="contact-grid" style="margin-top:18px">
+        <form id="contactForm" class="card" onsubmit="return handleSubmit(event)">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px">
+            <input name="name" placeholder="Nome" required style="flex:1">
+            <input name="company" placeholder="Empresa (opcional)" style="width:260px">
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px">
+            <input name="email" type="email" placeholder="E-mail" required style="flex:1">
+            <input name="phone" placeholder="Telefone/WhatsApp" value="+55 16 97603-9632" style="width:260px">
+          </div>
+          <textarea name="message" placeholder="Mensagem - descreva sua necessidade" required></textarea>
+          <div style="margin-top:12px;display:flex;gap:10px;justify-content:flex-end">
+            <button type="submit" class="btn-primary">Enviar Mensagem</button>
+          </div>
+        </form>
+
+        <aside class="card">
+          <h4>Informações</h4>
+          <p class="muted">E-mail: contato@techsolutions.com.br</p>
+          <p class="muted">WhatsApp: +55 16 97603-9632</p>
+          <p class="muted">Telefone fixo: +55 16 97603-9632</p>
+          <p class="muted">Horário de atendimento: Seg–Sex, 11:00–18:00</p>
+          <div style="margin-top:12px">
+            <h5 style="margin-bottom:8px">Redes Sociais</h5>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <a class="card" href="https://instagram.com/santoos99k" target="_blank">Instagram</a>
+              <a class="card" href="#">LinkedIn</a>
+              <a class="card" href="#">YouTube</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div style="margin-top:14px;" class="muted">CNPJ: (opcional) • Atendimento presencial em Ribeirão Preto - SP e remoto para todo o Brasil.</div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:20px">
+      <div>
+        <strong>TechSolutions</strong>
+        <div style="font-size:13px;color:#9b9b9b;margin-top:6px">© 2025 TechSolutions. Todos os direitos reservados.</div>
+      </div>
+      <div style="text-align:right">
+        <div style="font-size:13px;color:#9b9b9b">Contato: contato@techsolutions.com.br | +55 16 97603-9632</div>
+        <div style="margin-top:6px;color:#9b9b9b">Feito por Enzo dos Santos Adriano</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',function(e){
+        const target = document.querySelector(this.getAttribute('href'));
+        if(target){
+          e.preventDefault();
+          window.scrollTo({top: target.offsetTop - 64, behavior:'smooth'});
+        }
+      });
+    });
+
+    // Simple contact form handler (demo only)
+    function handleSubmit(e){
+      e.preventDefault();
+      const form = e.target;
+      const data = new FormData(form);
+      const payload = {};
+      data.forEach((v,k)=>payload[k]=v);
+      // Demo: show success message
+      alert('Mensagem enviada!\nObrigado, ' + (payload.name||'') + '. Vamos responder em breve.');
+      form.reset();
+      return false;
+    }
+  </script>
+</body>
+</html>
